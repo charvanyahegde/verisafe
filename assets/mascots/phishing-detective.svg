@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 220 220" fill="none" role="img" aria-label="Phishing Detective 3D mascot">
+  <defs>
+    <radialGradient id="clayBodyPD" cx="38%" cy="30%" r="68%">
+      <stop offset="0%" stop-color="#D2C2FF"/>
+      <stop offset="45%" stop-color="#9A77EA"/>
+      <stop offset="85%" stop-color="#7044C8"/>
+      <stop offset="100%" stop-color="#532C9E"/>
+    </radialGradient>
+    <filter id="softShadowPD" x="-15%" y="-15%" width="130%" height="135%">
+      <feDropShadow dx="0" dy="8" stdDeviation="6" flood-color="#29243B" flood-opacity="0.14"/>
+    </filter>
+  </defs>
+  <ellipse cx="110" cy="194" rx="64" ry="12" fill="#29243B" fill-opacity="0.12"/>
+  <ellipse cx="86" cy="180" rx="16" ry="11" fill="#5D35B0"/>
+  <ellipse cx="134" cy="180" rx="16" ry="11" fill="#5D35B0"/>
+  <!-- Main Clay Body -->
+  <rect x="52" y="48" width="116" height="132" rx="56" fill="url(#clayBodyPD)" filter="url(#softShadowPD)"/>
+  <ellipse cx="86" cy="68" rx="22" ry="9" transform="rotate(-16 86 68)" fill="#FFFFFF" fill-opacity="0.32"/>
+  <!-- Detective Beret / Cap -->
+  <g filter="url(#softShadowPD)">
+    <ellipse cx="110" cy="48" rx="44" ry="15" fill="#FFE28A"/>
+    <path d="M72 48C76 28 144 28 148 48Z" fill="#FFD15C"/>
+    <circle cx="110" cy="28" r="6" fill="#FFA978"/>
+  </g>
+  <!-- Detective Glasses -->
+  <g filter="url(#softShadowPD)">
+    <circle cx="88" cy="96" r="18" fill="#FAF7EF" fill-opacity="0.88" stroke="#29243B" stroke-width="4.5"/>
+    <circle cx="132" cy="96" r="18" fill="#FAF7EF" fill-opacity="0.88" stroke="#29243B" stroke-width="4.5"/>
+    <path d="M106 96H114" stroke="#29243B" stroke-width="4.5" stroke-linecap="round"/>
+  </g>
+  <!-- Eyes inside glasses -->
+  <circle cx="89" cy="97" r="7.5" fill="#29243B"/>
+  <circle cx="133" cy="97" r="7.5" fill="#29243B"/>
+  <circle cx="86.5" cy="94" r="2.6" fill="#FFFFFF"/>
+  <circle cx="130.5" cy="94" r="2.6" fill="#FFFFFF"/>
+  <!-- Cheek Blush & Curious Smirk -->
+  <ellipse cx="68" cy="112" rx="8" ry="5" fill="#FFB6C8" fill-opacity="0.85"/>
+  <ellipse cx="152" cy="112" rx="8" ry="5" fill="#FFB6C8" fill-opacity="0.85"/>
+  <path d="M101 116C106 121 115 120 119 114" stroke="#29243B" stroke-width="3.6" stroke-linecap="round"/>
+  <!-- Cute Detective Collar/Scarf -->
+  <path d="M78 134C92 146 128 146 142 134L135 148C122 157 98 157 85 148Z" fill="#FFB6C8"/>
+  <!-- Left & Right Arms + Suspicious Phishing Hook Card -->
+  <ellipse cx="44" cy="134" rx="15" ry="12" transform="rotate(-18 44 134)" fill="#8A63DF"/>
+  <ellipse cx="174" cy="128" rx="15" ry="12" transform="rotate(20 174 128)" fill="#8A63DF"/>
+  <g filter="url(#softShadowPD)">
+    <rect x="148" y="114" width="44" height="52" rx="12" fill="#FAF7EF" stroke="#FFA978" stroke-width="3"/>
+    <path d="M170 124V141C170 146 165 149 161 146C159 144 160 141 162 140" stroke="#7044C8" stroke-width="3.5" stroke-linecap="round"/>
+    <circle cx="170" cy="124" r="3" fill="#FFA978"/>
+    <line x1="158" y1="155" x2="182" y2="155" stroke="#FFB6C8" stroke-width="3.5" stroke-linecap="round"/>
+  </g>
+</svg>

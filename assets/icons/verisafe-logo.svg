@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 48 48" fill="none" aria-hidden="true">
+  <defs>
+    <linearGradient id="vsShieldGrad" x1="8" y1="4" x2="40" y2="44" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#9A76EA"/>
+      <stop offset="55%" stop-color="#7044C8"/>
+      <stop offset="100%" stop-color="#532B9F"/>
+    </linearGradient>
+    <linearGradient id="vsInnerGlow" x1="12" y1="8" x2="36" y2="38" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FAF7EF"/>
+      <stop offset="100%" stop-color="#EDE4FF"/>
+    </linearGradient>
+  </defs>
+  <rect x="2" y="2" width="44" height="44" rx="14" fill="#BCA5F5" fill-opacity="0.28"/>
+  <path d="M24 5L9 11.4V22.8C9 32.1 15.4 40.3 24 43C32.6 40.3 39 32.1 39 22.8V11.4L24 5Z" fill="url(#vsShieldGrad)"/>
+  <path d="M24 8.2L12 13.3V22.5C12 30 17.1 36.8 24 39.2C30.9 36.8 36 30 36 22.5V13.3L24 8.2Z" fill="url(#vsInnerGlow)"/>
+  <!-- QR-inspired geometric finder squares + trust check -->
+  <rect x="16" y="15.5" width="6.2" height="6.2" rx="1.6" fill="#7044C8"/>
+  <rect x="17.7" y="17.2" width="2.8" height="2.8" rx="0.7" fill="#FAF7EF"/>
+  <rect x="25.8" y="15.5" width="6.2" height="6.2" rx="1.6" fill="#7044C8"/>
+  <rect x="27.5" y="17.2" width="2.8" height="2.8" rx="0.7" fill="#FAF7EF"/>
+  <rect x="16" y="25.3" width="6.2" height="6.2" rx="1.6" fill="#7044C8"/>
+  <rect x="17.7" y="27" width="2.8" height="2.8" rx="0.7" fill="#FAF7EF"/>
+  <circle cx="29" cy="28.5" r="4.5" fill="#C9E9B5" stroke="#7044C8" stroke-width="1.5"/>
+  <path d="M27.1 28.5L28.5 29.9L31.1 27.1" stroke="#29243B" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

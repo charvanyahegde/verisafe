@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 220 220" fill="none" role="img" aria-label="Privacy Protector 3D mascot">
+  <defs>
+    <radialGradient id="clayBodyPP" cx="38%" cy="30%" r="68%">
+      <stop offset="0%" stop-color="#D2C2FF"/>
+      <stop offset="45%" stop-color="#9A77EA"/>
+      <stop offset="85%" stop-color="#7044C8"/>
+      <stop offset="100%" stop-color="#532C9E"/>
+    </radialGradient>
+    <linearGradient id="helmetGradPP" x1="56" y1="22" x2="164" y2="86" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#DFF5D1"/>
+      <stop offset="60%" stop-color="#C9E9B5"/>
+      <stop offset="100%" stop-color="#8BC471"/>
+    </linearGradient>
+    <filter id="softShadowPP" x="-15%" y="-15%" width="130%" height="135%">
+      <feDropShadow dx="0" dy="8" stdDeviation="6" flood-color="#29243B" flood-opacity="0.14"/>
+    </filter>
+  </defs>
+  <ellipse cx="110" cy="194" rx="64" ry="12" fill="#29243B" fill-opacity="0.12"/>
+  <ellipse cx="86" cy="180" rx="16" ry="11" fill="#5D35B0"/>
+  <ellipse cx="134" cy="180" rx="16" ry="11" fill="#5D35B0"/>
+  <!-- Main Clay Body -->
+  <rect x="50" y="52" width="120" height="128" rx="56" fill="url(#clayBodyPP)" filter="url(#softShadowPP)"/>
+  <!-- Protective Mint Helmet -->
+  <g filter="url(#softShadowPP)">
+    <path d="M52 78C52 44 78 24 110 24C142 24 168 44 168 78Z" fill="url(#helmetGradPP)" stroke="#FAF7EF" stroke-width="3"/>
+    <rect x="98" y="20" width="24" height="32" rx="10" fill="#FFE28A"/>
+    <ellipse cx="84" cy="48" rx="16" ry="6" transform="rotate(-18 84 48)" fill="#FFFFFF" fill-opacity="0.4"/>
+  </g>
+  <!-- Calm Confident Face -->
+  <circle cx="88" cy="100" r="10" fill="#29243B"/>
+  <circle cx="132" cy="100" r="10" fill="#29243B"/>
+  <circle cx="84.5" cy="96.5" r="3.4" fill="#FFFFFF"/>
+  <circle cx="128.5" cy="96.5" r="3.4" fill="#FFFFFF"/>
+  <ellipse cx="72" cy="112" rx="8.5" ry="5" fill="#FFB6C8" fill-opacity="0.85"/>
+  <ellipse cx="148" cy="112" rx="8.5" ry="5" fill="#FFB6C8" fill-opacity="0.85"/>
+  <path d="M100 114C105 120 115 120 120 114" stroke="#29243B" stroke-width="3.8" stroke-linecap="round"/>
+  <!-- Cute Lock Emblem on Belly -->
+  <ellipse cx="42" cy="134" rx="15" ry="12" transform="rotate(-18 42 134)" fill="#8A63DF"/>
+  <ellipse cx="178" cy="134" rx="15" ry="12" transform="rotate(18 178 134)" fill="#8A63DF"/>
+  <g filter="url(#softShadowPP)">
+    <rect x="93" y="138" width="34" height="26" rx="8" fill="#FAF7EF"/>
+    <path d="M101 138V131C101 126 105 122 110 122C115 122 119 126 119 131V138" stroke="#7044C8" stroke-width="4" stroke-linecap="round"/>
+    <circle cx="110" cy="150" r="4" fill="#7044C8"/>
+  </g>
+</svg>

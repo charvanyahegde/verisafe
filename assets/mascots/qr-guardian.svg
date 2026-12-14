@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 220 220" fill="none" role="img" aria-label="QR Guardian 3D mascot">
+  <defs>
+    <radialGradient id="clayBodyQR" cx="38%" cy="30%" r="68%">
+      <stop offset="0%" stop-color="#D2C2FF"/>
+      <stop offset="45%" stop-color="#9A77EA"/>
+      <stop offset="85%" stop-color="#7044C8"/>
+      <stop offset="100%" stop-color="#532C9E"/>
+    </radialGradient>
+    <radialGradient id="clayBellyQR" cx="45%" cy="35%" r="65%">
+      <stop offset="0%" stop-color="#ECE4FF"/>
+      <stop offset="100%" stop-color="#C8B4FA"/>
+    </radialGradient>
+    <linearGradient id="shieldQR" x1="130" y1="95" x2="188" y2="165" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#E2F7D6"/>
+      <stop offset="55%" stop-color="#C9E9B5"/>
+      <stop offset="100%" stop-color="#96C97D"/>
+    </linearGradient>
+    <filter id="softShadowQR" x="-15%" y="-15%" width="130%" height="135%">
+      <feDropShadow dx="0" dy="8" stdDeviation="6" flood-color="#29243B" flood-opacity="0.14"/>
+    </filter>
+  </defs>
+  <!-- Ground Shadow -->
+  <ellipse cx="110" cy="194" rx="64" ry="12" fill="#29243B" fill-opacity="0.12"/>
+  <!-- Cute Feet -->
+  <ellipse cx="83" cy="180" rx="16" ry="11" fill="#5D35B0"/>
+  <ellipse cx="127" cy="180" rx="16" ry="11" fill="#5D35B0"/>
+  <!-- Little Antenna -->
+  <path d="M105 44C105 34 111 28 111 24" stroke="#7044C8" stroke-width="6" stroke-linecap="round"/>
+  <circle cx="112" cy="22" r="8" fill="#FFE28A" filter="url(#softShadowQR)"/>
+  <circle cx="110" cy="19.5" r="2.6" fill="#FFF8DC"/>
+  <!-- Main Clay Body -->
+  <rect x="46" y="42" width="118" height="138" rx="56" fill="url(#clayBodyQR)" filter="url(#softShadowQR)"/>
+  <!-- Gloss Highlight -->
+  <ellipse cx="82" cy="64" rx="24" ry="10" transform="rotate(-18 82 64)" fill="#FFFFFF" fill-opacity="0.34"/>
+  <!-- Soft Belly Patch -->
+  <ellipse cx="105" cy="134" rx="34" ry="30" fill="url(#clayBellyQR)"/>
+  <!-- Left Arm holding QR tile -->
+  <ellipse cx="42" cy="126" rx="15" ry="12" transform="rotate(-24 42 126)" fill="#8A63DF"/>
+  <g filter="url(#softShadowQR)">
+    <rect x="16" y="96" width="42" height="42" rx="11" fill="#FAF7EF" stroke="#7044C8" stroke-width="3"/>
+    <rect x="23" y="103" width="10" height="10" rx="2.5" fill="#7044C8"/>
+    <rect x="41" y="103" width="10" height="10" rx="2.5" fill="#7044C8"/>
+    <rect x="23" y="121" width="10" height="10" rx="2.5" fill="#7044C8"/>
+    <rect x="41" y="121" width="5" height="5" rx="1" fill="#FFA978"/>
+    <rect x="46" y="126" width="5" height="5" rx="1" fill="#7044C8"/>
+  </g>
+  <!-- Face -->
+  <circle cx="84" cy="92" r="10" fill="#29243B"/>
+  <circle cx="126" cy="92" r="10" fill="#29243B"/>
+  <circle cx="80.5" cy="88.5" r="3.5" fill="#FFFFFF"/>
+  <circle cx="122.5" cy="88.5" r="3.5" fill="#FFFFFF"/>
+  <circle cx="87" cy="95" r="1.5" fill="#FFFFFF" fill-opacity="0.7"/>
+  <circle cx="129" cy="95" r="1.5" fill="#FFFFFF" fill-opacity="0.7"/>
+  <!-- Cheek Blush -->
+  <ellipse cx="69" cy="104" rx="9" ry="5.5" fill="#FFB6C8" fill-opacity="0.85"/>
+  <ellipse cx="141" cy="104" rx="9" ry="5.5" fill="#FFB6C8" fill-opacity="0.85"/>
+  <!-- Friendly Smile -->
+  <path d="M96 105C100 112 110 112 114 105" stroke="#29243B" stroke-width="3.8" stroke-linecap="round"/>
+  <!-- Right Arm holding Mint Shield -->
+  <ellipse cx="164" cy="128" rx="15" ry="12" transform="rotate(20 164 128)" fill="#8A63DF"/>
+  <g filter="url(#softShadowQR)">
+    <path d="M164 90L136 101V124C136 142 148 157 164 163C180 157 192 142 192 124V101L164 90Z" fill="url(#shieldQR)" stroke="#FAF7EF" stroke-width="3"/>
+    <path d="M153 125L161 133L176 116" stroke="#29243B" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+</svg>

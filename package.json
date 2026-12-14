@@ -1,0 +1,28 @@
+{
+  "name": "verisafe",
+  "version": "1.0.0",
+  "description": "VeriSafe – Your Digital Trust Companion. AI-Powered Digital Fraud Detection & Safety Platform for QR Code Phishing and Internship Scam Detection.",
+  "main": "backend/server.js",
+  "scripts": {
+    "start": "node backend/server.js",
+    "dev": "node backend/server.js",
+    "test": "node tests/run-all.js",
+    "test:qr": "node tests/qr-tests.js",
+    "test:internship": "node tests/internship-tests.js",
+    "test:company": "node tests/company-verification-tests.js",
+    "test:brand": "node tests/brand-verification-tests.js"
+  },
+  "keywords": [
+    "cybersecurity",
+    "qr-phishing",
+    "internship-scam",
+    "fraud-detection",
+    "risk-assessment",
+    "student-safety"
+  ],
+  "license": "MIT",
+  "dependencies": {
+    "express": "^4.21.2",
+    "html5-qrcode": "^2.3.8"
+  }
+}

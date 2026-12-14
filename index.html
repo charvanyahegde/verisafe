@@ -1,0 +1,1118 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>VeriSafe — Check before you click. Stay ahead of scams.</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,400..800;1,9..40,400..700&family=Playfair+Display:ital,wght@0,600;0,700;1,600&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="/frontend/css/style.css" />
+  <link rel="stylesheet" href="/frontend/css/components.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <button type="button" class="brand" data-nav="home" aria-label="VeriSafe Home">
+        <img src="/assets/icons/verisafe-logo.svg" alt="" class="brand-mark" />
+        <span class="brand-text">
+          <span class="brand-name">VeriSafe</span>
+          <span class="brand-tagline">Check before you click. Stay ahead of scams.</span>
+        </span>
+      </button>
+
+      <button
+        type="button"
+        id="nav-toggle"
+        class="nav-toggle"
+        aria-label="Toggle navigation menu"
+        aria-expanded="false"
+        aria-controls="main-nav"
+      >
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true">
+          <line x1="3" y1="6" x2="21" y2="6" />
+          <line x1="3" y1="12" x2="21" y2="12" />
+          <line x1="3" y1="18" x2="21" y2="18" />
+        </svg>
+      </button>
+
+      <nav id="main-nav" class="main-nav" aria-label="Primary Navigation">
+        <button type="button" class="nav-link is-active" data-nav="home">Home</button>
+        <button type="button" class="nav-link" data-nav="qr">QR Check</button>
+        <button type="button" class="nav-link" data-nav="internship">Internship Check</button>
+        <button type="button" class="nav-link" data-nav="brand">Brand Check</button>
+        <button type="button" class="nav-link" data-nav="references">Trusted QR</button>
+        <button type="button" class="nav-link" data-nav="history">History</button>
+        <button type="button" class="nav-link" data-nav="education">Safety Guide</button>
+      </nav>
+    </div>
+  </header>
+
+  <main class="main-content">
+    <div class="container">
+      <!-- Global Storage Warning Banner (hidden unless localStorage fails) -->
+      <div id="storage-warning" class="alert alert-warning" hidden>
+        Browser local storage is unavailable or restricted. VeriSafe will still analyse QR codes and internships, but history and trusted references will only persist during this session.
+      </div>
+
+      <!-- ==================================================================
+           PAGE 1: HOME — PLAYFUL ASYMMETRIC BENTO DASHBOARD
+           ================================================================== -->
+      <section id="page-home" class="page-view is-active" aria-labelledby="home-title">
+        <div class="hero-bento">
+          <div class="hero-copy-col">
+            <span class="pill-tag is-yellow">Your Digital Trust Companion</span>
+            <h1 id="home-title" class="hero-title editorial-heading">
+              Your digital world <span class="editorial-italic">deserves</span> protection.
+            </h1>
+            <p class="hero-copy">
+              Scan smarter. Spot scams. Stay safe. Built for students, creators, and freshers — VeriSafe breaks down sketchy QR links and too-good-to-be-true internship offers in plain language before you click or apply.
+            </p>
+            <div class="hero-actions">
+              <button type="button" class="btn btn-primary" data-nav="qr">Check a QR</button>
+              <button type="button" class="btn btn-secondary" data-nav="internship">Verify Internship</button>
+            </div>
+          </div>
+
+          <div class="hero-mascot-stage">
+            <div class="hero-blob" aria-hidden="true"></div>
+            <span class="floating-badge top-left">100% Local-First</span>
+            <img
+              src="/assets/mascots/qr-guardian.svg"
+              alt="QR Guardian 3D mascot holding a shield and QR square"
+              class="hero-mascot-img mascot-float"
+            />
+            <span class="floating-badge bottom-right">Zero Auto-Redirects</span>
+          </div>
+        </div>
+
+        <!-- Asymmetric Bento Feature Grid -->
+        <div class="bento-grid-12">
+          <!-- QR Check — Lavender Card (7 cols) -->
+          <article class="bento-card surface-lavender bento-span-7">
+            <div class="bento-feature-inner">
+              <div class="bento-feature-copy">
+                <div>
+                  <span class="pill-tag is-cream">Module 01 · QR Shield</span>
+                  <h2 class="editorial-heading" style="margin-top: 12px;">QR Check</h2>
+                  <p>
+                    Inspect live camera scans, uploaded QR images, or pasted URLs before your browser ever loads a page. Spots shorteners, IP traps, punycode, and brand lookalikes.
+                  </p>
+                </div>
+                <div>
+                  <button type="button" class="btn btn-primary btn-sm" data-nav="qr">Scan or Paste QR</button>
+                </div>
+              </div>
+              <img
+                src="/assets/mascots/qr-guardian.svg"
+                alt="QR Guardian mascot"
+                class="bento-mascot-corner mascot-float-slow"
+              />
+            </div>
+          </article>
+
+          <!-- Internship Check — Soft Pink Card (5 cols) -->
+          <article class="bento-card surface-pink bento-span-5">
+            <div class="bento-feature-inner">
+              <div class="bento-feature-copy">
+                <div>
+                  <span class="pill-tag is-cream">Module 02 · Offer Audit</span>
+                  <h2 class="editorial-heading" style="margin-top: 12px;">Internship Check</h2>
+                  <p>
+                    Spot registration fees, fake urgency, suspicious recruiter emails, and sensitive ID requests across 14 transparent scam checks.
+                  </p>
+                </div>
+                <div>
+                  <button type="button" class="btn btn-primary btn-sm" data-nav="internship">Verify Internship</button>
+                </div>
+              </div>
+              <img
+                src="/assets/mascots/internship-guardian.svg"
+                alt="Internship Guardian mascot holding verification badge"
+                class="bento-mascot-corner mascot-float"
+              />
+            </div>
+          </article>
+
+          <!-- Trusted QR — Mint Card (4 cols) -->
+          <article class="bento-card surface-mint bento-span-4">
+            <div class="bento-feature-inner">
+              <div class="bento-feature-copy">
+                <div>
+                  <span class="pill-tag is-cream">Saved Vault</span>
+                  <h3 style="margin-top: 10px;">Trusted QR</h3>
+                  <p style="font-size: 0.9rem;">
+                    Save verified campus or club QR links and catch changed destinations immediately.
+                  </p>
+                </div>
+                <div>
+                  <button type="button" class="btn btn-soft btn-sm" data-nav="references">Open Vault</button>
+                </div>
+              </div>
+              <img
+                src="/assets/mascots/privacy-protector.svg"
+                alt="Privacy Protector mascot wearing protective helmet"
+                class="bento-mascot-sm mascot-float-slow"
+              />
+            </div>
+          </article>
+
+          <!-- Security History — Peach Card (4 cols) -->
+          <article class="bento-card surface-peach bento-span-4">
+            <div class="bento-feature-inner">
+              <div class="bento-feature-copy">
+                <div>
+                  <span class="pill-tag is-cream">Activity Log</span>
+                  <h3 style="margin-top: 10px;">Security History</h3>
+                  <p style="font-size: 0.9rem;">
+                    Search past QR scans and internship checks stored privately in your browser.
+                  </p>
+                </div>
+                <div>
+                  <button type="button" class="btn btn-soft btn-sm" data-nav="history">View History</button>
+                </div>
+              </div>
+              <img
+                src="/assets/mascots/deepfake-detective.svg"
+                alt="Deepfake Detective mascot with magnifying glass"
+                class="bento-mascot-sm mascot-float"
+              />
+            </div>
+          </article>
+
+          <!-- Safety Guide — Butter Yellow Card (4 cols) -->
+          <article class="bento-card surface-yellow bento-span-4">
+            <div class="bento-feature-inner">
+              <div class="bento-feature-copy">
+                <div>
+                  <span class="pill-tag is-cream">Learn &amp; Level Up</span>
+                  <h3 style="margin-top: 10px;">Safety Guide</h3>
+                  <p style="font-size: 0.9rem;">
+                    Bite-sized visual cards on phishing, deepfakes, malware, and student scam traps.
+                  </p>
+                </div>
+                <div>
+                  <button type="button" class="btn btn-soft btn-sm" data-nav="education">Explore Guide</button>
+                </div>
+              </div>
+              <img
+                src="/assets/mascots/phishing-detective.svg"
+                alt="Phishing Detective mascot wearing detective glasses"
+                class="bento-mascot-sm mascot-float-slow"
+              />
+            </div>
+          </article>
+
+          <!-- Brand & Product Authenticity — Glassmorphic Lavender/Pink Card (12 cols) -->
+          <article class="bento-card glass-panel bento-span-12" style="grid-column: span 12; background: linear-gradient(125deg, #EFE7FF 0%, #FFE6EF 100%);">
+            <div class="bento-feature-inner">
+              <div class="bento-feature-copy">
+                <div>
+                  <span class="pill-tag is-pink">Module 03 · Brand &amp; Product Authenticity</span>
+                  <h2 class="editorial-heading" style="margin-top: 10px;">Brand Check</h2>
+                  <p style="max-width: 66ch;">
+                    Check brand identities, trademark links, GS1 barcodes, product QR links, packaging image metadata, and seller website domain age before you buy.
+                  </p>
+                </div>
+                <div>
+                  <button type="button" class="btn btn-primary btn-sm" data-nav="brand">Check Brand &amp; Product</button>
+                </div>
+              </div>
+              <img
+                src="/assets/mascots/brand-guardian.svg"
+                alt="Brand Guardian 3D mascot holding barcode tag and authenticity seal"
+                class="bento-mascot-corner mascot-float"
+              />
+            </div>
+          </article>
+        </div>
+
+        <!-- Security Overview Strip -->
+        <section aria-label="Security Overview" class="stats-strip">
+          <div class="stat-box">
+            <div>
+              <div class="stat-label">Total Checks Performed</div>
+              <div class="stat-note">Stored privately on-device</div>
+            </div>
+            <div id="stat-total-checks" class="stat-value">0</div>
+          </div>
+          <div class="stat-box">
+            <div>
+              <div class="stat-label">Flagged Assessments</div>
+              <div class="stat-note">Suspicious or Dangerous results</div>
+            </div>
+            <div id="stat-suspicious-checks" class="stat-value">0</div>
+          </div>
+          <div class="stat-box">
+            <div>
+              <div class="stat-label">Trusted QR References</div>
+              <div class="stat-note">Verified links saved</div>
+            </div>
+            <div id="stat-trusted-refs" class="stat-value">0</div>
+          </div>
+        </section>
+
+        <!-- Recent Activity & Quick Habits Bento Row -->
+        <div class="bento-grid-12">
+          <section class="bento-card surface-cream bento-span-7" aria-labelledby="recent-activity-title">
+            <div class="card-header">
+              <div>
+                <span class="pill-tag is-peach">Live Feed</span>
+                <h2 id="recent-activity-title" class="card-title" style="margin-top: 8px;">Recent Activity</h2>
+                <p class="card-description">Your latest QR and internship checks</p>
+              </div>
+              <button type="button" class="btn btn-sm btn-secondary" data-nav="history">View All</button>
+            </div>
+            <div id="home-recent-list" class="history-list"></div>
+          </section>
+
+          <section class="bento-card surface-lavender bento-span-5" aria-labelledby="home-tips-title">
+            <div class="card-header">
+              <div>
+                <span class="pill-tag is-cream">Smart Habits</span>
+                <h2 id="home-tips-title" class="card-title" style="margin-top: 8px;">Quick Street Smarts</h2>
+              </div>
+              <button type="button" class="btn btn-sm btn-soft" data-nav="education">All 8 Topics</button>
+            </div>
+            <div class="indicator-list" style="margin: 0;">
+              <div class="indicator-item">
+                <div class="indicator-title">Never pay to get hired</div>
+                <p class="indicator-body">Real internships pay you — skip offers asking for registration, kit, or laptop deposits.</p>
+              </div>
+              <div class="indicator-item">
+                <div class="indicator-title">Inspect before tapping</div>
+                <p class="indicator-body">Shortened links and pasted stickers on campus flyers deserve a quick QR Guardian scan first.</p>
+              </div>
+              <div class="indicator-item">
+                <div class="indicator-title">Risk scores guide, not guarantee</div>
+                <p class="indicator-body">Always double-check official company pages before sharing documents or credentials.</p>
+              </div>
+            </div>
+          </section>
+        </div>
+      </section>
+
+      <!-- ==================================================================
+           PAGE 2: QR CODE SAFETY CHECK
+           ================================================================== -->
+      <section id="page-qr" class="page-view" aria-labelledby="qr-title">
+        <div class="page-header">
+          <div class="page-header-copy">
+            <span class="pill-tag is-lavender">Module 01 · QR Guardian</span>
+            <h1 id="qr-title" class="editorial-heading" style="margin-top: 10px;">QR Code Safety Check</h1>
+            <p class="page-subtitle">
+              Scan with your camera, upload a QR image, or paste a URL. VeriSafe extracts the complete payload safely and never opens scanned links automatically.
+            </p>
+          </div>
+        </div>
+
+        <div class="workspace-split">
+          <!-- Large Lavender Scanning Card -->
+          <div class="qr-scanner-card">
+            <div class="module-mascot-banner">
+              <img src="/assets/mascots/qr-guardian.svg" alt="QR Guardian mascot" class="mascot-float" />
+              <div>
+                <div style="font-weight: 700; font-size: 0.98rem;">QR Guardian is ready to inspect</div>
+                <div class="field-hint">Choose live camera, upload a screenshot, or test a link manually.</div>
+              </div>
+            </div>
+
+            <div class="tab-group" role="tablist" aria-label="QR Input Method">
+              <button type="button" class="tab-btn is-active" data-qr-tab="camera" role="tab" aria-selected="true">Live Camera</button>
+              <button type="button" class="tab-btn" data-qr-tab="upload" role="tab" aria-selected="false">Upload Image</button>
+              <button type="button" class="tab-btn" data-qr-tab="manual" role="tab" aria-selected="false">Manual URL / Text</button>
+            </div>
+
+            <!-- Tab 1: Camera -->
+            <div id="qr-tab-camera" class="tab-panel is-active">
+              <div class="field" style="margin-bottom: 12px;">
+                <label for="camera-select" class="field-label">Select Camera</label>
+                <select id="camera-select" class="select">
+                  <option value="">Detecting available cameras...</option>
+                </select>
+              </div>
+
+              <div class="scanner-box">
+                <div class="qr-frame-corners">
+                  <div class="qr-scan-line" aria-hidden="true"></div>
+                  <div id="qr-reader"></div>
+                  <p id="camera-placeholder" class="field-hint">
+                    Camera preview is off. Click "Start Camera" and grant permission to scan a QR code inside this frame.
+                  </p>
+                </div>
+              </div>
+
+              <div class="hero-actions">
+                <button type="button" id="btn-start-camera" class="btn btn-primary">Start Camera</button>
+                <button type="button" id="btn-stop-camera" class="btn btn-secondary" disabled>Stop Camera</button>
+                <button type="button" id="btn-refresh-cameras" class="btn btn-soft">Refresh Cameras</button>
+              </div>
+              <div id="qr-camera-error" class="alert alert-danger" hidden style="margin-top: 14px;"></div>
+            </div>
+
+            <!-- Tab 2: Upload -->
+            <div id="qr-tab-upload" class="tab-panel">
+              <label id="qr-dropzone" class="upload-dropzone" for="qr-file-input">
+                <strong>Upload QR Image or Drag &amp; Drop Here</strong>
+                <p class="field-hint" style="margin-top: 6px;">Supports PNG, JPG, JPEG, and WebP screenshots. Decoded privately in your browser.</p>
+                <input type="file" id="qr-file-input" accept="image/*" class="sr-only" />
+              </label>
+              <div id="qr-file-decoder" class="sr-only" aria-hidden="true"></div>
+              <div id="qr-upload-error" class="alert alert-danger" hidden style="margin-top: 14px;"></div>
+            </div>
+
+            <!-- Tab 3: Manual -->
+            <div id="qr-tab-manual" class="tab-panel">
+              <div class="preset-row" aria-label="Sample QR Payloads">
+                <button type="button" class="chip-btn" data-qr-sample="https://careers.microsoft.com/students/us/en">Safe HTTPS</button>
+                <button type="button" class="chip-btn" data-qr-sample="https://bit.ly/3xCampusBonus">Shortener</button>
+                <button type="button" class="chip-btn" data-qr-sample="http://198.51.100.42/paypal/login?verify=urgent">IP + Phishing</button>
+                <button type="button" class="chip-btn" data-qr-sample="https://paypa1-verify.account-check.xyz/login?redirect=https%3A%2F%2Fevil.example">Impersonation</button>
+                <button type="button" class="chip-btn" data-qr-sample="WiFi Guest Pass: Library-2F | Ask front desk for today's code.">Plain Text</button>
+              </div>
+              <form id="qr-manual-form" class="form-grid">
+                <div class="field">
+                  <label for="qr-manual-input" class="field-label">URL or QR Content</label>
+                  <textarea id="qr-manual-input" class="textarea" placeholder="Paste a QR URL (e.g. https://example.com) or plain text content..."></textarea>
+                </div>
+                <div>
+                  <button type="submit" class="btn btn-primary">Analyse QR Content</button>
+                </div>
+              </form>
+              <div id="qr-manual-error" class="alert alert-danger" hidden style="margin-top: 14px;"></div>
+            </div>
+
+            <hr style="border: 0; border-top: 1px solid rgba(41,36,59,0.12); margin: 20px 0;" />
+
+            <!-- Trusted Reference Selector & Privacy Consent -->
+            <div class="form-grid">
+              <div class="field">
+                <label for="qr-trusted-select" class="field-label">Compare Against Trusted QR Reference (Optional)</label>
+                <select id="qr-trusted-select" class="select">
+                  <option value="">None — do not compare against a saved reference</option>
+                </select>
+                <span class="field-hint">
+                  VeriSafe cannot detect physical QR sticker tampering unless you compare against a previously saved reference.
+                </span>
+              </div>
+
+              <label class="checkbox-row">
+                <input type="checkbox" id="qr-external-consent" />
+                <span>
+                  Allow optional backend reputation check if configured on this server. By default, VeriSafe analyses everything locally without sending URLs externally.
+                </span>
+              </label>
+            </div>
+          </div>
+
+          <!-- QR Extracted Content & Results -->
+          <div id="qr-output-column">
+            <div id="qr-empty-result" class="card empty-state">
+              <img src="/assets/mascots/qr-guardian.svg" alt="" class="empty-mascot mascot-float" />
+              <h3>Ready to Inspect</h3>
+              <p>Scan a QR code, upload an image, or test a sample URL to view the extracted destination, technical breakdown, and risk assessment.</p>
+            </div>
+
+            <div id="qr-extracted-card" class="card" hidden style="margin-bottom: 20px;">
+              <div class="card-header" style="margin-bottom: 12px;">
+                <div>
+                  <span class="pill-tag is-mint">Extracted Payload</span>
+                  <h2 class="card-title" style="margin-top: 8px;">Safe Text Preview</h2>
+                  <p class="card-description">Displayed safely without executing or opening links</p>
+                </div>
+                <button type="button" id="btn-save-trusted-ref" class="btn btn-sm btn-secondary">Save to Trusted QR</button>
+              </div>
+              <div id="qr-raw-content" class="content-preview"></div>
+              <div class="meta-grid">
+                <div class="meta-item">
+                  <div class="meta-label">Content Kind</div>
+                  <div id="qr-meta-type" class="meta-value">-</div>
+                </div>
+                <div class="meta-item">
+                  <div class="meta-label">Protocol</div>
+                  <div id="qr-meta-protocol" class="meta-value">-</div>
+                </div>
+                <div class="meta-item">
+                  <div class="meta-label">Domain / Target</div>
+                  <div id="qr-meta-domain" class="meta-value">-</div>
+                </div>
+                <div class="meta-item">
+                  <div class="meta-label">Reference Check</div>
+                  <div id="qr-meta-reference" class="meta-value">Not selected</div>
+                </div>
+              </div>
+              <div id="qr-trusted-mismatch-alert" class="alert alert-danger" hidden style="margin-top: 14px; margin-bottom: 0;"></div>
+            </div>
+
+            <div id="qr-result-container"></div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ==================================================================
+           PAGE 3: INTERNSHIP SCAM DETECTOR & COMPANY VERIFICATION ENGINE
+           ================================================================== -->
+      <section id="page-internship" class="page-view" aria-labelledby="internship-title">
+        <div class="page-header">
+          <div class="page-header-copy">
+            <span class="pill-tag is-pink">Module 02 · Company &amp; Offer Intelligence</span>
+            <h1 id="internship-title" class="editorial-heading" style="margin-top: 10px;">Internship &amp; Company Verification</h1>
+            <p class="page-subtitle">
+              Verify whether a company exists in public corporate registries, check official website &amp; careers listings, compare recruiter email domains, and scan the offer message for scam signals.
+            </p>
+          </div>
+        </div>
+
+        <div class="workspace-split">
+          <!-- Peach Bento Form Card -->
+          <div class="bento-card surface-peach">
+            <div class="module-mascot-banner">
+              <img src="/assets/mascots/internship-guardian.svg" alt="Internship Guardian mascot" class="mascot-float" />
+              <div>
+                <div style="font-weight: 700; font-size: 0.98rem;">Internship Guardian Live Verification</div>
+                <div class="field-hint">Search real corporate records and verify website, listing, and recruiter consistency.</div>
+              </div>
+            </div>
+
+            <form id="internship-form" class="form-grid" novalidate>
+              <div class="field">
+                <label for="int-company" class="field-label">Company Name *</label>
+                <div style="display: flex; gap: 8px; flex-wrap: wrap;">
+                  <input
+                    id="int-company"
+                    type="text"
+                    class="input"
+                    style="flex: 1; min-width: 200px;"
+                    placeholder="Enter registered company name (e.g., Infosys, Microsoft, Stripe)..."
+                  />
+                  <button type="button" id="btn-search-company" class="btn btn-secondary btn-sm">Find Entities</button>
+                </div>
+              </div>
+
+              <div id="company-candidates-card" class="card" style="padding: 14px 16px;" hidden>
+                <div style="display: flex; justify-content: space-between; align-items: center; gap: 8px;">
+                  <strong style="font-size: 0.88rem;">Matching Corporate Entities (Select One)</strong>
+                  <span id="candidate-count-badge" class="pill-tag is-lavender">0 matches</span>
+                </div>
+                <div id="company-candidates-list" class="candidate-list"></div>
+              </div>
+
+              <div class="form-row-2">
+                <div class="field">
+                  <label for="int-company-website" class="field-label">Company Website (Optional)</label>
+                  <input
+                    id="int-company-website"
+                    type="text"
+                    class="input"
+                    placeholder="https://company.com"
+                  />
+                </div>
+                <div class="field">
+                  <label for="int-role" class="field-label">Internship Role</label>
+                  <input
+                    id="int-role"
+                    type="text"
+                    class="input"
+                    placeholder="e.g., Software Engineering Intern"
+                  />
+                </div>
+              </div>
+
+              <div class="form-row-2">
+                <div class="field">
+                  <label for="int-email" class="field-label">Recruiter Email (Optional)</label>
+                  <input id="int-email" type="email" class="input" placeholder="careers@company.com" />
+                </div>
+                <div class="field">
+                  <label for="int-website" class="field-label">Job Application URL (Optional)</label>
+                  <input
+                    id="int-website"
+                    type="text"
+                    class="input"
+                    placeholder="https://company.com/careers/role"
+                  />
+                </div>
+              </div>
+
+              <details class="tech-details" open>
+                <summary>Offer Message &amp; Payment / Stipend Heuristic Check (Optional)</summary>
+                <div class="tech-details-body form-grid">
+                  <div class="preset-row" aria-label="Sample Offer Text Cases" style="margin-bottom: 4px;">
+                    <button type="button" class="chip-btn" data-int-sample="genuine">Fill Sample Offer Text</button>
+                    <button type="button" class="chip-btn" data-int-sample="regfee">Fill Fee Scam Text</button>
+                    <button type="button" class="chip-btn" data-int-sample="sensitive">Fill Urgent + ID Text</button>
+                  </div>
+                  <div class="field">
+                    <label for="int-description" class="field-label">Internship Description / Offer Message</label>
+                    <textarea
+                      id="int-description"
+                      class="textarea"
+                      placeholder="Paste the full internship post, WhatsApp/Telegram message, or offer email for 14-point scam text analysis..."
+                    ></textarea>
+                  </div>
+                  <div class="form-row-2">
+                    <div class="field">
+                      <label for="int-stipend" class="field-label">Offered Stipend</label>
+                      <input id="int-stipend" type="text" class="input" placeholder="₹15,000/month or Unpaid" />
+                    </div>
+                    <div class="field">
+                      <label for="int-fees" class="field-label">Registration / Training Fee Details</label>
+                      <input id="int-fees" type="text" class="input" placeholder="None, or fee amount" />
+                    </div>
+                  </div>
+                  <div class="field">
+                    <label for="int-contact" class="field-label">Recruiter Contact Information</label>
+                    <input id="int-contact" type="text" class="input" placeholder="Official LinkedIn / phone / WhatsApp" />
+                  </div>
+                </div>
+              </details>
+
+              <div id="internship-form-error" class="alert alert-danger" hidden></div>
+
+              <div class="hero-actions">
+                <button type="submit" id="btn-verify-internship" class="btn btn-primary">Run Real Verification</button>
+                <button type="button" id="btn-reset-internship" class="btn btn-soft">Clear Form</button>
+              </div>
+            </form>
+          </div>
+
+          <!-- Lavender Bento Output Column -->
+          <div id="internship-output-column" style="display: grid; gap: 18px;">
+            <div id="internship-loading" class="loading-card" hidden>
+              <div class="spinner-ring" aria-hidden="true"></div>
+              <div>
+                <div style="font-weight: 700;">Verifying company &amp; internship evidence...</div>
+                <div class="field-hint">Checking corporate registries, official website, redirects, careers listings, and recruiter email domain.</div>
+              </div>
+            </div>
+
+            <div id="internship-empty-result" class="bento-card surface-lavender empty-state">
+              <img src="/assets/mascots/internship-guardian.svg" alt="" class="empty-mascot mascot-float" />
+              <h3>Ready to Verify</h3>
+              <p>Enter a company name (plus optional website, role, recruiter email, or job link) to view a 4-part intelligence report: Company Identity, Internship Authenticity, Recruiter Authenticity, and Risk Assessment.</p>
+            </div>
+            <div id="internship-result-container"></div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ==================================================================
+           PAGE 3B: BRAND & PRODUCT AUTHENTICITY CHECK
+           ================================================================== -->
+      <section id="page-brand" class="page-view" aria-labelledby="brand-title">
+        <div class="page-header">
+          <div class="page-header-copy">
+            <span class="pill-tag is-pink">Module 03 · Brand Guardian</span>
+            <h1 id="brand-title" class="editorial-heading" style="margin-top: 10px;">Brand &amp; Product Authenticity Check</h1>
+            <p class="page-subtitle">
+              Verify brand identity, trademark links, GS1 barcodes or product QR codes, image metadata, and seller domain age before trusting a storefront or listing.
+            </p>
+          </div>
+        </div>
+
+        <div class="workspace-split">
+          <!-- Glassmorphic Lavender + Pink Bento Form Card -->
+          <div class="bento-card surface-lavender" style="background: linear-gradient(160deg, #EDE5FF 0%, #FFE7F0 100%);">
+            <div class="module-mascot-banner">
+              <img src="/assets/mascots/brand-guardian.svg" alt="Brand Guardian mascot" class="mascot-float" />
+              <div>
+                <div style="font-weight: 700; font-size: 0.98rem;">Brand Guardian Authenticity Audit</div>
+                <div class="field-hint">Search real brand records, validate product codes, and inspect seller websites.</div>
+              </div>
+            </div>
+
+            <form id="brand-form" class="form-grid" novalidate>
+              <div class="field">
+                <label for="brand-name" class="field-label">Brand Name</label>
+                <div style="display: flex; gap: 8px; flex-wrap: wrap;">
+                  <input
+                    id="brand-name"
+                    type="text"
+                    class="input"
+                    style="flex: 1; min-width: 200px;"
+                    placeholder="e.g., Apple, Nike, Sony, Titan..."
+                  />
+                  <button type="button" id="btn-search-brand" class="btn btn-secondary btn-sm">Find Brand</button>
+                </div>
+              </div>
+
+              <div id="brand-candidates-card" class="glass-panel" style="padding: 14px 16px;" hidden>
+                <div style="display: flex; justify-content: space-between; align-items: center; gap: 8px;">
+                  <strong style="font-size: 0.88rem;">Matching Brand Entities (Select One)</strong>
+                  <span id="brand-candidate-count" class="pill-tag is-pink">0 matches</span>
+                </div>
+                <div id="brand-candidates-list" class="candidate-list"></div>
+              </div>
+
+              <div class="form-row-2">
+                <div class="field">
+                  <label for="brand-product-name" class="field-label">Product Name</label>
+                  <input id="brand-product-name" type="text" class="input" placeholder="e.g., Wireless Earbuds / Running Shoes" />
+                </div>
+                <div class="field">
+                  <label for="brand-product-category" class="field-label">Product Category</label>
+                  <select id="brand-product-category" class="select">
+                    <option value="">Select category (optional)</option>
+                    <option value="Electronics & Audio">Electronics &amp; Audio</option>
+                    <option value="Apparel & Footwear">Apparel &amp; Footwear</option>
+                    <option value="Cosmetics & Personal Care">Cosmetics &amp; Personal Care</option>
+                    <option value="Food & Supplements">Food &amp; Supplements</option>
+                    <option value="Watches & Accessories">Watches &amp; Accessories</option>
+                    <option value="Other Consumer Goods">Other Consumer Goods</option>
+                  </select>
+                </div>
+              </div>
+
+              <div class="form-row-2">
+                <div class="field">
+                  <label for="brand-barcode-qr" class="field-label">Barcode (EAN/UPC) or Product QR URL</label>
+                  <input id="brand-barcode-qr" type="text" class="input" placeholder="e.g., 8901058852429 or https://..." />
+                </div>
+                <div class="field">
+                  <label for="brand-serial" class="field-label">Serial / Batch Number (Optional)</label>
+                  <input id="brand-serial" type="text" class="input" placeholder="e.g., SN-4920A88" />
+                </div>
+              </div>
+
+              <div class="field">
+                <label for="brand-seller-url" class="field-label">Purchase Website or Seller Info</label>
+                <input
+                  id="brand-seller-url"
+                  type="text"
+                  class="input"
+                  placeholder="https://store-example.com or seller name"
+                />
+              </div>
+
+              <div class="field">
+                <label class="field-label" for="brand-image-input">Product Image (Optional · PNG/JPG/WebP up to 3 MB)</label>
+                <label id="brand-image-dropzone" class="upload-dropzone" for="brand-image-input" style="padding: 18px 14px;">
+                  <strong>Upload a product or packaging photo</strong>
+                  <div class="field-hint" style="margin-top: 4px;">Validates file signature, resolution, and editing metadata locally &amp; safely.</div>
+                  <input type="file" id="brand-image-input" accept="image/png,image/jpeg,image/webp,image/gif" class="sr-only" />
+                </label>
+                <div id="brand-image-preview-wrap" class="image-preview-box" hidden>
+                  <img id="brand-image-thumb" src="" alt="Uploaded product preview" class="image-preview-thumb" />
+                  <div style="flex: 1;">
+                    <div id="brand-image-name" style="font-weight: 700; font-size: 0.86rem;"></div>
+                    <div id="brand-image-size" class="field-hint"></div>
+                  </div>
+                  <button type="button" id="btn-clear-brand-image" class="btn btn-sm btn-secondary">Remove</button>
+                </div>
+              </div>
+
+              <div id="brand-form-error" class="alert alert-danger" hidden></div>
+
+              <div class="hero-actions">
+                <button type="submit" id="btn-verify-brand" class="btn btn-primary">Verify Brand &amp; Product</button>
+                <button type="button" id="btn-reset-brand" class="btn btn-soft">Clear Form</button>
+              </div>
+            </form>
+          </div>
+
+          <!-- Output Column -->
+          <div id="brand-output-column" style="display: grid; gap: 18px;">
+            <div id="brand-loading" class="glass-panel" hidden>
+              <div style="display: flex; align-items: center; gap: 14px;">
+                <div class="spinner-ring" aria-hidden="true"></div>
+                <div>
+                  <div style="font-weight: 700;">Checking brand, trademark, barcode, and seller records...</div>
+                  <div class="field-hint">Running live lookups with safe URL and image validation.</div>
+                </div>
+              </div>
+              <div class="progress-steps" aria-hidden="true">
+                <div class="progress-step is-active">1. Brand &amp; Trademark</div>
+                <div class="progress-step is-active">2. Product &amp; Barcode</div>
+                <div class="progress-step is-active">3. Seller &amp; RDAP Age</div>
+                <div class="progress-step is-active">4. Evidence Report</div>
+              </div>
+            </div>
+
+            <div id="brand-empty-result" class="glass-panel empty-state">
+              <img src="/assets/mascots/brand-guardian.svg" alt="" class="empty-mascot mascot-float" />
+              <h3>Ready to Verify Authenticity</h3>
+              <p>Enter a brand name, barcode/QR, seller website, or product photo to receive 5 separate status checks, evidence links, limitations, and a GREEN / YELLOW / RED assessment.</p>
+            </div>
+            <div id="brand-result-container"></div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ==================================================================
+           PAGE 4: TRUSTED QR REFERENCES
+           ================================================================== -->
+      <section id="page-references" class="page-view" aria-labelledby="refs-title">
+        <div class="page-header">
+          <div class="page-header-copy">
+            <span class="pill-tag is-mint">Verified QR Collection</span>
+            <h1 id="refs-title" class="editorial-heading" style="margin-top: 10px;">Trusted QR References</h1>
+            <p class="page-subtitle">
+              Save verified QR destinations (campus portals, library Wi-Fi, club payment links) and compare new scans against them to catch swapped destinations.
+            </p>
+          </div>
+        </div>
+
+        <div class="alert alert-info">
+          <strong>Important boundary:</strong> VeriSafe can warn you when a scanned destination differs from a reference you previously saved. It cannot detect physical sticker replacement without a saved reference.
+        </div>
+
+        <div class="workspace-split">
+          <div class="bento-card surface-mint">
+            <div class="module-mascot-banner">
+              <img src="/assets/mascots/privacy-protector.svg" alt="Privacy Protector mascot" class="mascot-float" />
+              <div>
+                <h2 id="ref-form-title" class="card-title" style="margin-bottom: 2px;">Add Trusted QR Reference</h2>
+                <div class="field-hint">Stored locally in your browser's trusted vault.</div>
+              </div>
+            </div>
+
+            <form id="trusted-ref-form" class="form-grid">
+              <input type="hidden" id="ref-edit-id" value="" />
+              <div class="field">
+                <label for="ref-label" class="field-label">Reference Name *</label>
+                <input id="ref-label" type="text" class="input" placeholder="e.g., University Fee Portal" required />
+              </div>
+              <div class="field">
+                <label for="ref-destination" class="field-label">Verified Destination (URL or Exact Text) *</label>
+                <input id="ref-destination" type="text" class="input" placeholder="e.g., https://payments.university.edu/fees" required />
+              </div>
+              <div class="field">
+                <label for="ref-notes" class="field-label">Location / Notes (Optional)</label>
+                <input id="ref-notes" type="text" class="input" placeholder="e.g., Admin block notice board" />
+              </div>
+              <div id="ref-form-error" class="alert alert-danger" hidden></div>
+              <div class="hero-actions">
+                <button type="submit" id="btn-save-ref" class="btn btn-primary">Save Reference</button>
+                <button type="button" id="btn-cancel-ref-edit" class="btn btn-soft" hidden>Cancel Edit</button>
+              </div>
+            </form>
+          </div>
+
+          <div class="card">
+            <div class="card-header">
+              <div>
+                <h2 class="card-title">Saved QR Cards</h2>
+                <p class="card-description">Search, filter, compare, or remove saved references</p>
+              </div>
+            </div>
+
+            <div class="toolbar">
+              <div class="toolbar-filters">
+                <input id="ref-search" type="search" class="input" placeholder="Search label, URL, or notes..." style="max-width: 240px;" />
+                <select id="ref-filter-type" class="select" style="max-width: 170px;">
+                  <option value="all">All Types</option>
+                  <option value="url">Web URLs</option>
+                  <option value="other">Plain Text / UPI</option>
+                </select>
+              </div>
+            </div>
+
+            <div id="trusted-ref-list" class="trusted-cards-grid"></div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ==================================================================
+           PAGE 5: UNIFIED SECURITY HISTORY
+           ================================================================== -->
+      <section id="page-history" class="page-view" aria-labelledby="history-title">
+        <div class="page-header">
+          <div class="page-header-copy">
+            <span class="pill-tag is-peach">Local Activity Feed</span>
+            <h1 id="history-title" class="editorial-heading" style="margin-top: 10px;">Scan &amp; Check History</h1>
+            <p class="page-subtitle">
+              Review past QR scans and internship assessments. Only non-sensitive summaries and risk outputs are stored locally in your browser.
+            </p>
+          </div>
+        </div>
+
+        <div class="bento-card surface-peach" style="margin-bottom: 22px;">
+          <div class="toolbar" style="margin-bottom: 0;">
+            <div class="toolbar-filters">
+              <input id="history-search" type="search" class="input" placeholder="Search URL, company, or warning..." style="max-width: 280px;" />
+              <select id="history-filter-type" class="select" style="max-width: 190px;">
+                <option value="all">All Check Types</option>
+                <option value="qr">QR Checks</option>
+                <option value="internship">Internship Checks</option>
+                <option value="brand">Brand &amp; Product Checks</option>
+              </select>
+              <select id="history-filter-risk" class="select" style="max-width: 190px;">
+                <option value="all">All Risk Levels</option>
+                <option value="low">Safe / Low Risk (0–29)</option>
+                <option value="medium">Suspicious / Medium (30–59)</option>
+                <option value="high">Dangerous / High (60–100)</option>
+              </select>
+            </div>
+            <button type="button" id="btn-clear-history" class="btn btn-danger-outline btn-sm">Clear History</button>
+          </div>
+        </div>
+
+        <div class="card">
+          <div id="history-list" class="history-list"></div>
+        </div>
+      </section>
+
+      <!-- ==================================================================
+           PAGE 6: SAFETY GUIDE — 8 COLOURFUL COURSE CARDS WITH MASCOTS
+           ================================================================== -->
+      <section id="page-education" class="page-view" aria-labelledby="edu-title">
+        <div class="page-header">
+          <div class="page-header-copy">
+            <span class="pill-tag is-yellow">Cybersecurity Playbook</span>
+            <h1 id="edu-title" class="editorial-heading" style="margin-top: 10px;">Safety Guide &amp; Scam Playbook</h1>
+            <p class="page-subtitle">
+              Bite-sized, beginner-friendly lessons on the digital threats students and freshers face most — plus how VeriSafe evaluates risk transparently.
+            </p>
+          </div>
+        </div>
+
+        <div class="edu-grid">
+          <!-- 1. QR Fraud -->
+          <article class="course-card surface-lavender">
+            <div>
+              <div class="course-card-top">
+                <div>
+                  <span class="pill-tag is-cream">Lesson 01</span>
+                  <h2 style="margin-top: 10px;">QR Fraud ("Quishing")</h2>
+                  <p>Attackers paste fake QR stickers or send deceptive QR codes to open lookalike login or UPI payment pages.</p>
+                </div>
+                <img src="/assets/mascots/qr-guardian.svg" alt="QR Guardian mascot" class="course-mascot mascot-float" />
+              </div>
+              <ul class="edu-list">
+                <li>Inspect the decoded domain before opening any QR link.</li>
+                <li>Compare campus or fee posters against your Trusted QR vault.</li>
+              </ul>
+              <div class="learn-more-box" hidden>
+                <strong>Deep Dive:</strong> Watch for shortened links (like bit.ly), raw IP addresses, and misspelled brand names (like <code>paypa1</code>). VeriSafe parses every QR payload as inert text first so scripts never run automatically.
+              </div>
+            </div>
+            <div>
+              <button type="button" class="btn btn-soft btn-sm btn-learn-more">Learn more</button>
+            </div>
+          </article>
+
+          <!-- 2. Internship Scams -->
+          <article class="course-card surface-pink">
+            <div>
+              <div class="course-card-top">
+                <div>
+                  <span class="pill-tag is-cream">Lesson 02</span>
+                  <h2 style="margin-top: 10px;">Internship Scams</h2>
+                  <p>Fake recruiters target freshers with guaranteed offers, inflated stipends, and upfront registration or training fees.</p>
+                </div>
+                <img src="/assets/mascots/internship-guardian.svg" alt="Internship Guardian mascot" class="course-mascot mascot-float-slow" />
+              </div>
+              <ul class="edu-list">
+                <li>Never pay registration, kit, or "refundable" laptop deposits.</li>
+                <li>Verify recruiter emails against the company's official domain.</li>
+              </ul>
+              <div class="learn-more-box" hidden>
+                <strong>Deep Dive:</strong> Scammers use countdown pressure ("confirm within 2 hours") so students do not consult college placement cells or mentors. VeriSafe checks 14 separate indicators before assigning risk.
+              </div>
+            </div>
+            <div>
+              <button type="button" class="btn btn-soft btn-sm btn-learn-more">Learn more</button>
+            </div>
+          </article>
+
+          <!-- 3. Deepfake Awareness -->
+          <article class="course-card surface-yellow">
+            <div>
+              <div class="course-card-top">
+                <div>
+                  <span class="pill-tag is-cream">Lesson 03</span>
+                  <h2 style="margin-top: 10px;">Deepfake Awareness</h2>
+                  <p>AI-cloned voices and synthetic video calls impersonate professors, friends, or hiring managers in urgent money requests.</p>
+                </div>
+                <img src="/assets/mascots/deepfake-detective.svg" alt="Deepfake Detective mascot" class="course-mascot mascot-float" />
+              </div>
+              <ul class="edu-list">
+                <li>Verify unusual video or voice requests via a second independent channel.</li>
+                <li>Watch for robotic cadence, lip-sync glitches, or refusal to answer live checks.</li>
+              </ul>
+              <div class="learn-more-box" hidden>
+                <strong>Deep Dive:</strong> Agree on a family or team verification habit: if someone asks for emergency transfers over voice or video, hang up and call their saved number directly.
+              </div>
+            </div>
+            <div>
+              <button type="button" class="btn btn-soft btn-sm btn-learn-more">Learn more</button>
+            </div>
+          </article>
+
+          <!-- 4. Malware Prevention -->
+          <article class="course-card surface-peach">
+            <div>
+              <div class="course-card-top">
+                <div>
+                  <span class="pill-tag is-cream">Lesson 04</span>
+                  <h2 style="margin-top: 10px;">Malware Prevention</h2>
+                  <p>Malicious APKs, cracked software, and poisoned browser extensions silently steal saved passwords and session cookies.</p>
+                </div>
+                <img src="/assets/mascots/malware-monster.svg" alt="Malware Monster mascot" class="course-mascot mascot-float-slow" />
+              </div>
+              <ul class="edu-list">
+                <li>Install apps only from official app stores or verified project repositories.</li>
+                <li>Avoid running "offer-letter.exe" or macro-enabled resumes from strangers.</li>
+              </ul>
+              <div class="learn-more-box" hidden>
+                <strong>Deep Dive:</strong> Keep your OS and browser updated, disable unnecessary app permissions, and never disable OS security warnings to run an installer sent by a "recruiter".
+              </div>
+            </div>
+            <div>
+              <button type="button" class="btn btn-soft btn-sm btn-learn-more">Learn more</button>
+            </div>
+          </article>
+
+          <!-- 5. Spear Phishing -->
+          <article class="course-card surface-mint">
+            <div>
+              <div class="course-card-top">
+                <div>
+                  <span class="pill-tag is-cream">Lesson 05</span>
+                  <h2 style="margin-top: 10px;">Spear Phishing</h2>
+                  <p>Personalized emails or DMs use your college name, course, or recent project to trick you into logging into fake portals.</p>
+                </div>
+                <img src="/assets/mascots/phishing-detective.svg" alt="Phishing Detective mascot" class="course-mascot mascot-float" />
+              </div>
+              <ul class="edu-list">
+                <li>Check the sender's actual email domain, not just their display name.</li>
+                <li>Type your university or bank URL manually instead of clicking email links.</li>
+              </ul>
+              <div class="learn-more-box" hidden>
+                <strong>Deep Dive:</strong> Spear phishers scrape public LinkedIn profiles or hackathon rosters to appear credible. Enabling app-based MFA or passkeys prevents stolen passwords from working alone.
+              </div>
+            </div>
+            <div>
+              <button type="button" class="btn btn-soft btn-sm btn-learn-more">Learn more</button>
+            </div>
+          </article>
+
+          <!-- 6. Ransomware Awareness -->
+          <article class="course-card surface-lavender">
+            <div>
+              <div class="course-card-top">
+                <div>
+                  <span class="pill-tag is-cream">Lesson 06</span>
+                  <h2 style="margin-top: 10px;">Ransomware Awareness</h2>
+                  <p>Malicious payloads encrypt thesis files, photos, and project folders, demanding payment to restore access.</p>
+                </div>
+                <img src="/assets/mascots/malware-monster.svg" alt="Malware Monster mascot" class="course-mascot mascot-float-slow" />
+              </div>
+              <ul class="edu-list">
+                <li>Keep regular offline or versioned cloud backups of coursework and projects.</li>
+                <li>Never pay ransom without guidance; backups make extortion powerless.</li>
+              </ul>
+              <div class="learn-more-box" hidden>
+                <strong>Deep Dive:</strong> Follow the 3-2-1 backup habit for your final-year projects: 3 copies, 2 different media types, and 1 remote/offline copy disconnected from your daily laptop.
+              </div>
+            </div>
+            <div>
+              <button type="button" class="btn btn-soft btn-sm btn-learn-more">Learn more</button>
+            </div>
+          </article>
+
+          <!-- 7. CEO Fraud -->
+          <article class="course-card surface-pink">
+            <div>
+              <div class="course-card-top">
+                <div>
+                  <span class="pill-tag is-cream">Lesson 07</span>
+                  <h2 style="margin-top: 10px;">CEO / Boss Fraud</h2>
+                  <p>Scammers spoof a startup founder, professor, or club president asking new interns to buy gift cards or send urgent wire transfers.</p>
+                </div>
+                <img src="/assets/mascots/phishing-detective.svg" alt="Phishing Detective mascot" class="course-mascot mascot-float" />
+              </div>
+              <ul class="edu-list">
+                <li>Be skeptical of "Are you free? Keep this confidential" messages from leadership.</li>
+                <li>Never purchase gift cards or pay vendor invoices on a personal card for an intern task.</li>
+              </ul>
+              <div class="learn-more-box" hidden>
+                <strong>Deep Dive:</strong> New interns are targeted during week one because they want to impress managers. Always verify financial requests through your team's official Slack/Teams channel or in person.
+              </div>
+            </div>
+            <div>
+              <button type="button" class="btn btn-soft btn-sm btn-learn-more">Learn more</button>
+            </div>
+          </article>
+
+          <!-- 8. Tailgating & Physical Security -->
+          <article class="course-card surface-mint">
+            <div>
+              <div class="course-card-top">
+                <div>
+                  <span class="pill-tag is-cream">Lesson 08</span>
+                  <h2 style="margin-top: 10px;">Tailgating &amp; Privacy</h2>
+                  <p>Attackers slip through badge-locked doors behind polite students or swap physical QR signs in labs and lobbies.</p>
+                </div>
+                <img src="/assets/mascots/privacy-protector.svg" alt="Privacy Protector mascot" class="course-mascot mascot-float-slow" />
+              </div>
+              <ul class="edu-list">
+                <li>Lock your laptop screen whenever stepping away in libraries or coworking spaces.</li>
+                <li>Do not hold secure campus doors open for unbadged strangers, and verify lobby QR stickers.</li>
+              </ul>
+              <div class="learn-more-box" hidden>
+                <strong>Deep Dive:</strong> Digital safety starts offline too. VeriSafe reminds you what automated checks can and cannot spot — physical QR sticker swaps are only caught if you saved the original Trusted QR Reference earlier.
+              </div>
+            </div>
+            <div>
+              <button type="button" class="btn btn-soft btn-sm btn-learn-more">Learn more</button>
+            </div>
+          </article>
+        </div>
+
+        <!-- How VeriSafe Analyses + Privacy Notice -->
+        <div class="bento-card surface-cream" style="margin-top: 24px;">
+          <span class="pill-tag is-lavender">Transparency &amp; Privacy</span>
+          <h2 class="editorial-heading" style="margin-top: 10px;">How VeriSafe Works &amp; What It Cannot Detect</h2>
+          <p style="margin-top: 8px;">
+            VeriSafe runs deterministic rule-based checks locally in your browser by default. Scanned QR payloads are displayed safely as plain text and never opened automatically. History records and Trusted QR References are stored only in your browser's <code>localStorage</code>, and no personal details are sent externally unless you opt in to a configured backend reputation provider. Automated scores are structured <strong>risk assessments</strong> — never guarantees of safety or legal proof of fraud.
+          </p>
+        </div>
+      </section>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div>
+        <strong>VeriSafe</strong> — Check before you click. Stay ahead of scams.
+      </div>
+      <div class="footer-links">
+        <button type="button" class="footer-link-btn" data-nav="qr">QR Check</button>
+        <button type="button" class="footer-link-btn" data-nav="internship">Internship Check</button>
+        <button type="button" class="footer-link-btn" data-nav="brand">Brand Check</button>
+        <button type="button" class="footer-link-btn" data-nav="references">Trusted QR</button>
+        <button type="button" class="footer-link-btn" data-nav="education">Safety Guide</button>
+      </div>
+    </div>
+  </footer>
+
+  <!-- History Record Detail Modal -->
+  <div id="history-modal" class="modal-backdrop" role="dialog" aria-modal="true" aria-labelledby="modal-title">
+    <div class="modal-card">
+      <div class="card-header">
+        <div>
+          <h2 id="modal-title" class="card-title">Assessment Details</h2>
+          <p id="modal-subtitle" class="card-description"></p>
+        </div>
+        <button type="button" id="btn-close-modal" class="btn btn-sm btn-secondary">Close</button>
+      </div>
+      <div id="modal-body"></div>
+    </div>
+  </div>
+
+  <!-- Scripts: offline html5-qrcode + modular VeriSafe engine & UI -->
+  <script src="/vendor/html5-qrcode.min.js"></script>
+  <script src="/frontend/js/risk-engine.js"></script>
+  <script src="/frontend/js/qr-analyser.js"></script>
+  <script src="/frontend/js/internship-analyser.js"></script>
+  <script src="/frontend/js/history.js"></script>
+  <script src="/frontend/js/trusted-references.js"></script>
+  <script src="/frontend/js/qr-scanner.js"></script>
+  <script src="/frontend/js/navigation.js"></script>
+  <script src="/frontend/js/app.js"></script>
+</body>
+</html>
